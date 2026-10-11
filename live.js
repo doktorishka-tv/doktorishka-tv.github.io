@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://d3rg.shop/3/rd.php?url=/f/RgsdRr");
+  window.location.replace("https://smotrim-filmix.xyz/Boec-2026-R5dk");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
